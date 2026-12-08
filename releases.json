@@ -16,5 +16,11 @@
       "url": "https://superluminal.blob.core.windows.net/public-installers/SuperluminalLinux-1.0.7705.679-alpha.tar.gz",
       "hash": "sha256-TkbKQArcICAcLCQ1N3ZnQmsu1pfLpULgrIYI2BuGRa4="
     }
+  },
+  "1.0.7753.701-alpha": {
+    "x86_64-linux": {
+      "url": "https://superluminal.blob.core.windows.net/public-installers/SuperluminalLinux-1.0.7753.701-alpha.tar.gz",
+      "hash": "sha256-twg0iJmzpqX6jTENW1brvjy0co2beX+O6tj/ui77X18="
+    }
   }
 }
